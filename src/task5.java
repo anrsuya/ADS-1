@@ -1,0 +1,15 @@
+import java.util.Scanner;
+
+public class task5 {
+    public static long fibonacci(int n) {
+        if (n == 0) return 0;
+        if (n == 1) return 1;
+        return fibonacci(n - 1) + fibonacci(n - 2);
+    }
+
+    public static void run(Scanner sc) {
+        System.out.print("Enter n: ");
+        int n = sc.nextInt();
+        System.out.println(fibonacci(n));
+    }
+}
